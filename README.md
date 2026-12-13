@@ -18,7 +18,8 @@ shadcn/ui · Vitest · Git.
 
 ## Available
 
-Currently independent. Open to developer roles, remote or in Galicia, and
-to freelance projects.
+Currently independent. Open to developer roles, remote or on-site, and to
+relocating anywhere in the EU (EU citizen, no visa needed). Also open to
+freelance projects.
 
 📍 Santiago de Compostela, Spain · [ikerromero.com](https://www.ikerromero.com) · [LinkedIn](https://www.linkedin.com/in/ikerromerodev)
