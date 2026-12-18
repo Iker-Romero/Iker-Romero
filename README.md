@@ -16,8 +16,8 @@ authentication migration to better-auth, PWA distribution improvements.
 Stack: Next.js · TypeScript · Node.js · MongoDB · Mongoose · Tailwind CSS · 
 shadcn/ui · Vitest · Git.
 
-AI-assisted development: Claude Code daily. I challenge the plan first and
-require tests that prove the result.
+AI-assisted development: Claude Code daily since 2025, after years of coding
+without agents. I challenge the plan first and require tests that prove the result.
 
 ## Available
 
